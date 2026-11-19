@@ -2,7 +2,7 @@
 
 ![Higgsfield Gateway: a budget-capped gateway for the Higgsfield API on Cloudflare Workers](docs/assets/banner.webp)
 
-**A secure, budget-capped gateway for the [Higgsfield API](https://docs.higgsfield.ai) on Cloudflare Workers.**
+**Open-source Higgsfield API tools for production: a secure, budget-capped gateway for the [Higgsfield API](https://docs.higgsfield.ai) on Cloudflare Workers, with a typed TypeScript client.**
 Run Genjutsu Light and Seedance 2.5 video jobs from your bots and web apps.
 The gateway owns the API key, the media and the budget, and never spends past its caps.
 
